@@ -2,7 +2,7 @@
 
 ## Class 01
 
-### [Read](https://github.com/antBecker/reading-notes/wiki/Class-01:-Network-Traffic-Analysis-with-Wireshark)
+### [Read: Network Traffic Analysis With Wireshark](https://github.com/antBecker/reading-notes/wiki/Class-01:-Network-Traffic-Analysis-With-Wireshark)
 
 ## Class 02
 
