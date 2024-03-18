@@ -13,10 +13,17 @@
 
 
 Telnet: Port 23-
+
 SSH: Port 22-
+
 DNS: Port 53-
+
 SMTP: Port 23-
+
 HTTP: Port 88-
+
 HTTPS: Port 443-
+
 RDP: Port 3389-
+
 Ping: No ports
