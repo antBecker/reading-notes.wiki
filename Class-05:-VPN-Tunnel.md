@@ -10,8 +10,8 @@ TCP/IP is a combination of connection protocols used to establish a handshake co
 VPN's are often used for privacy, to access geographically locked content, to avoid censorship, and prevent ISP tracking.
 
 ## Explain the difference between the three types of VPNs.
-Personal VPNs: They are popular for securing private connections and bypassing geographical restrictions.
+**Personal VPNs:** They are popular for securing private connections and bypassing geographical restrictions.
 
-Remote access VPNs: They allow accessing network resources like you're physically in that location.
+**Remote access VPNs:** They allow accessing network resources like you're physically in that location.
 
-Site-to-site VPNs: They are popular among businesses, healthcare institutions, among others.
+**Site-to-site VPNs:** They are popular among businesses, healthcare institutions, among others.
